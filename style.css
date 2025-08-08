@@ -158,4 +158,10 @@ ul,
     border-radius: 10px;
 }
 
-
+.footer {
+    width: 100%;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    text-align: center;
+    padding: 30px 100px;
+}
